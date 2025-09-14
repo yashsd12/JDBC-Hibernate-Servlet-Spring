@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\yashs\OneDrive\Desktop\JDBC\Spting_Autowiring\src\main\java\com\jsp\spring\autowiring\AutowireByConstructor.java"/>
+			<item value="C:\Users\yashs\OneDrive\Desktop\JDBC\Hibernate_Caching\src\main\java\com\jsp\hibernate\caching\level1\Product.java"/>
+			<item value="C:\Users\yashs\OneDrive\Desktop\JDBC\Hibernate_OneToOne\src\main\java\com\jsp\hibernate\Hibernate_OneToOne\App.java"/>
+			<item value="C:\Users\yashs\OneDrive\Desktop\JDBC\servlet_demo\src\main\webapp\index.html"/>
+			<item value="C:\Users\yashs\OneDrive\Desktop\JDBC\JDBC_demo\pom.xml"/>
+			<item value="C:\Users\yashs\OneDrive\Desktop\JDBC\JDBC_EmployeeDB\src\com\jsp\jdbc\employeedb\EmployeeDao.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.jsp.spring.Spring_MVC_StudentDB"/>
+			<item value="com.jsp.spring_mvc_studentdb"/>
+			<item value="com.jsp.spring.annotation"/>
+			<item value="com.jsp.spring_applicationcontext"/>
+			<item value="com.jsp.spring.autowiring"/>
+			<item value="com.jsp.spring.springbeginning"/>
+		</list>
+		<list key="groupId">
+			<item value="com.jsp.spring"/>
+		</list>
+		<list key="artifactId">
+			<item value="Spring_MVC_StudentDB"/>
+			<item value="Annotation"/>
+			<item value="Spring_ApplicationContext"/>
+			<item value="Autowiring"/>
+			<item value="SpringBeginning"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+		<list key="ciManagementUrl">
+		</list>
+		<list key="ciManagementSystem">
+		</list>
+		<list key="issueManagementSystem">
+		</list>
+		<list key="issueManagementUrl">
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\yashs\Downloads\SpringBoot_Demo\SpringBoot_Demo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

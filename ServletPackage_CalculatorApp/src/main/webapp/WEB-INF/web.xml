@@ -1,0 +1,48 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  
+  <servlet>
+  	<servlet-name>ADD</servlet-name>
+  	<servlet-class>com.jsp.cal.jdbc.AdditionServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+  	<servlet-name>SUB</servlet-name>
+	<servlet-class>com.jsp.cal.jdbc.SubstractionServlet</servlet-class>
+  </servlet>
+  
+  <servlet>
+  	<servlet-name>MUL</servlet-name>
+  	<servlet-class>com.jsp.cal.jdbc.MultiplicationServlet</servlet-class>
+  </servlet>
+  
+   <servlet>
+  	<servlet-name>DIV</servlet-name>
+  	<servlet-class>com.jsp.cal.jdbc.DivisionServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>ADD</servlet-name>
+  	<url-pattern>/add-number</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+  	<servlet-name>SUB</servlet-name>
+ <url-pattern>/substraction-number</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+  	<servlet-name>MUL</servlet-name>
+  	<url-pattern>/multiplication-number</url-pattern>
+  </servlet-mapping>
+  
+  <servlet-mapping>
+  	<servlet-name>DIV</servlet-name>
+  	<url-pattern>/division-number</url-pattern>
+  </servlet-mapping>
+
+</web-app>

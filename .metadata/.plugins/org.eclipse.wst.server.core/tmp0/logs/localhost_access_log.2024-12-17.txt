@@ -1,0 +1,10 @@
+127.0.0.1 - - [17/Dec/2024:14:52:58 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [17/Dec/2024:14:52:59 +0530] "GET /SpringMVC_StudentDB/WEB-INF/classes/META-INF/persistence.xml HTTP/1.1" 404 682
+0:0:0:0:0:0:0:1 - - [17/Dec/2024:14:53:00 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [17/Dec/2024:14:54:29 +0530] "GET /SpringMVC_StudentDB/WEB-INF/classes/META-INF/persistence.xml HTTP/1.1" 404 682
+127.0.0.1 - - [17/Dec/2024:14:59:19 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [17/Dec/2024:14:59:20 +0530] "GET /SpringMVC_StudentDB/WEB-INF/classes/META-INF/persistence.xml HTTP/1.1" 404 682
+127.0.0.1 - - [17/Dec/2024:15:01:53 +0530] "GET / HTTP/1.1" 404 751
+127.0.0.1 - - [17/Dec/2024:15:02:26 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [17/Dec/2024:15:02:27 +0530] "GET /SpringMVC_StudentDB/index.jsp HTTP/1.1" 200 281
+0:0:0:0:0:0:0:1 - - [17/Dec/2024:15:02:39 +0530] "GET /SpringMVC_StudentDB/AddStudent.jsp HTTP/1.1" 200 569

@@ -1,0 +1,7 @@
+package com.jsp.springboot_boot.actor.service;
+
+import com.jsp.springboot_boot.actor.entity.Actor;
+
+public interface ActorService {
+	Actor addActor(Actor actor);
+}

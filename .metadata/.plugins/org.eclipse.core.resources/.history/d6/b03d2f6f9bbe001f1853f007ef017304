@@ -1,0 +1,5 @@
+package com.jsp.springboot_boot.actor.repository;
+
+public class ActorRepository {
+
+}

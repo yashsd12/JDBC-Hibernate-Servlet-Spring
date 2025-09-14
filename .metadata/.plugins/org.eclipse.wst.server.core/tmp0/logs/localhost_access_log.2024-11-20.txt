@@ -1,0 +1,14 @@
+127.0.0.1 - - [20/Nov/2024:15:23:32 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:15:23:32 +0530] "GET /ServletProject_Student-Management-System/index.jsp HTTP/1.1" 200 317
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:15:23:32 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:15:23:35 +0530] "GET /ServletProject_Student-Management-System/display-all-students HTTP/1.1" 200 1289
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:15:23:40 +0530] "GET /ServletProject_Student-Management-System/delete-student?studentId=103 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:15:23:40 +0530] "GET /ServletProject_Student-Management-System/display-all-students HTTP/1.1" 200 1017
+127.0.0.1 - - [20/Nov/2024:16:47:52 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:16:47:54 +0530] "GET /ServletProject_LifeCycle/index.jsp HTTP/1.1" 200 176
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:16:47:56 +0530] "GET /ServletProject_LifeCycle/on-click HTTP/1.1" 404 788
+127.0.0.1 - - [20/Nov/2024:16:49:43 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:16:49:44 +0530] "GET /ServletProject_LifeCycle/index.jsp HTTP/1.1" 200 176
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:16:49:46 +0530] "GET /ServletProject_LifeCycle/on-click HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:16:50:01 +0530] "GET /ServletProject_LifeCycle/on-click HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [20/Nov/2024:16:52:52 +0530] "GET /ServletProject_LifeCycle/on-click HTTP/1.1" 200 -

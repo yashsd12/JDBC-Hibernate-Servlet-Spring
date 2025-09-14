@@ -1,0 +1,20 @@
+package com.jsp.spring_boot.demo.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestMethod;
+import org.springframework.web.bind.annotation.ResponseBody;
+
+@Controller
+@ResponseBody
+public class DemoController {
+	
+	@RequestMapping(value = "/print",method = RequestMethod.GET)
+	public String print() {
+		return "Hellow world!!";
+	}
+	@RequestMapping()
+	public int add(int num1,int num2) {
+		return num1+num2;
+	}
+}

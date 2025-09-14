@@ -1,0 +1,13 @@
+package com.jsp.springboot_boot.actor.service;
+
+import java.util.List;
+
+import org.springframework.web.servlet.ModelAndView;
+
+import com.jsp.springboot_boot.actor.entity.Actor;
+
+public interface ActorService {
+	public  Actor addActor(Actor actor);
+
+	public List<Actor> findAllActors();
+}

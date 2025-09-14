@@ -1,0 +1,9 @@
+package com.jsp.springboot_boot.actor.repository;
+import java.lang.Integer;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.jsp.springboot_boot.actor.entity.Actor;
+
+public interface ActorRepository extends JpaRepository<Actor, Integer> {
+
+}

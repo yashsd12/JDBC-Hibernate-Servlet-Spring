@@ -1,0 +1,17 @@
+package com.jsp.springboot_boot.actor.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.ResponseBody;
+
+import com.jsp.springboot_boot.actor.service.ActorService;
+import com.jsp.springboot_boot.actor.serviceimpl.ActorServiceImpl;
+
+@Controller
+@ResponseBody
+public class ActorController {
+	@Autowired
+	private ActorService actorService;
+	//ActorService ac = new ActorServiceImpl();
+	
+}
